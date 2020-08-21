@@ -1,4 +1,4 @@
-# AWS Go SDK를 활용한 인스턴스(VM) 생성 가이드
+# AWS Go SDK를 활용한 인스턴스(VM) 생성 팁
 * AWS: Amazon Web Service
 * SDK: Software Development Kit
 
