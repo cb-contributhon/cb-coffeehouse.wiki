@@ -1,5 +1,13 @@
 # Welcome to Cloud-Barista's Coffeehouse Wiki
 
+☕ 여기는 자유로운 공간 입니다. 궁금한것, 알리고 싶은것, 정보, 키워드, 커맨드 등 자유롭게 올려주세요.
+
+**선 등록, 후 정리** 를 기반으로 멘토, 멘티가 함께 정리하면 조금 더 좋은 Wiki가 되리라 생각합니다. 😊 
+
+> "선 등록"은 상단 Issues 탭에서 새로운 Issue를 생성하는 것을 말합니다. 중복 작업을 피하기 위해 Issue Title과 Comments, Assignees 지정, Labels 잊지마세요~
+
+<br />
+
 ## Amazon Web Services (AWS)
 - [AWS Instance Creation Tip by AWS Go SDK](AWS-Instance-Creation-Tip)
 - [Amazon EC2-Creating an AWS EC2 Instance](https://chloe-codes1.gitbook.io/til/aws/aws_tips/amazon_ec2-creating_an_aws_ec2_instance)
