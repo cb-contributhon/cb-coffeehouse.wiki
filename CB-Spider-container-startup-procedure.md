@@ -1,5 +1,7 @@
 # CB-Spider container 시작 절차
 
+**주의!!** 아직 테스트 전입니다  ㅠ
+
 ## 1. 메타정보 삭제
 ```
 sudo rm -rf /tmp/meta_db/*
