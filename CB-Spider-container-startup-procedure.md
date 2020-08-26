@@ -14,7 +14,7 @@ sudo docker pull cloudbaristaorg/cb-spider:v0.2.0-20200821
 
 # 3. 기존 CB-Spider container 정지 및 삭제
 ```
-sudo docker cb-spider
+sudo docker stop cb-spider
 ```
 기존 CB-Spider run시 `--rm` 옵션를 추가하였기 때문에 정지하면 자동 삭제됨(4번 참고)
 
