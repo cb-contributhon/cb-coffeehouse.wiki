@@ -14,10 +14,16 @@
 - [One step into the key pair](One-step-into-the-key-pair)
 
 ## Git
+### Getting Started with Git
 - [Git 101](Git-101)
+- [누구나 쉽게 이해할 수 있는 Git 입문](https://backlog.com/git-tutorial/kr/)
+
+### Git Command
 - [Git Tips & Tricks](Git-Tips-&-Tricks)
 - [Git stash 명령어 사용하기](https://github.com/cb-contributhon/cb-coffeehouse/tree/master/scripts/docker-setup)
-- [좋은 git 커밋 메시지를 작성하기 위한 7가지 약속](https://meetup.toast.com/posts/106)
+
+### How to write a good commit message
+- [좋은 git 커밋 메시지를 작성하기 위한 7가지 약속](https://meetup.toast.com/posts/106), 이 밖에도 좋은 글이 많이 있습니다 😄 
 
 ## Docker
 - [Docker 한방 설치 Script](https://github.com/cb-contributhon/cb-coffeehouse/tree/master/scripts/docker-setup)
