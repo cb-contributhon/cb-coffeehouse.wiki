@@ -14,7 +14,8 @@ Cloud-Barista의 각 Framework 개발을 위해서는 아래 가이드에 명시
 
 ## Go 초보자를 위한 Tutorial 추천
 Go를 처음 접하는 분들을 위해 튜토리얼을 공유 드립니다.
-- [Go Tutorial](https://www.tutorialspoint.com/go/index.htm), 영문, 현직자가 추천
-- [예제로 배우는 Go 프로그래밍](http://golang.site/go/basics), 국문
-👍 [The Go Playground](https://play.golang.org/), Golang 공식 홈페이지에서 제공하는 Playground
+- [Go Tutorial](https://www.tutorialspoint.com/go/index.htm) - 영문, 현직자가 추천
+- [예제로 배우는 Go 프로그래밍](http://golang.site/go/basics) - 국문
+
+👍 [The Go Playground](https://play.golang.org/) - Golang 공식 홈페이지에서 제공하는 Playground
 
