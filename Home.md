@@ -23,6 +23,7 @@
 ### Git Command
 - [Git Tips & Tricks](Git-Tips-&-Tricks)
 - [Git stash 명령어 사용하기](https://github.com/cb-contributhon/cb-coffeehouse/tree/master/scripts/docker-setup)
+- [rebase 로 커밋 합치기](http://ko.gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html)
 
 ### How to write a good commit message
 - [좋은 git 커밋 메시지를 작성하기 위한 7가지 약속](https://meetup.toast.com/posts/106), 이 밖에도 좋은 글이 많이 있습니다 😄 
