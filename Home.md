@@ -44,3 +44,8 @@
 
 ## Cloud-Barista
 - [CB-Spider 컨테이너 시작 절차](CB-Spider-container-startup-procedure)
+
+<br />
+
+## Window
+- [WSL2 초기 셋업부터 도커로 서버 실행까지](https://www.44bits.io/ko/post/wsl2-install-and-basic-usage)
