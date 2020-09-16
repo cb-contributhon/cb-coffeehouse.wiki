@@ -54,3 +54,6 @@
 - [CB-Spider 컨테이너 시작 절차](CB-Spider-container-startup-procedure)
 
 ---
+
+## The others
+- [VM에서 Public IP 확인 방법](How-to-check-public-IP-in-a-virtual-machine)
