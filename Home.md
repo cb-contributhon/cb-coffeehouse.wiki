@@ -6,14 +6,14 @@
 
 > "선 등록"은 상단 Issues 탭에서 새로운 Issue를 생성하는 것을 말합니다. 중복 작업을 피하기 위해 Issue Title과 Comments, Assignees 지정, Labels 잊지마세요~
 
-<br />
+---
 
 ## Amazon Web Services (AWS)
 - [AWS Instance Creation Tip by AWS Go SDK](AWS-Instance-Creation-Tip)
 - [Amazon EC2-Creating an AWS EC2 Instance](https://chloe-codes1.gitbook.io/til/aws/aws_tips/amazon_ec2-creating_an_aws_ec2_instance)
 - [One step into the key pair](One-step-into-the-key-pair)
 
-<br />
+---
 
 ## Git
 ### Getting Started with Git
@@ -28,24 +28,29 @@
 ### How to write a good commit message
 - [좋은 git 커밋 메시지를 작성하기 위한 7가지 약속](https://meetup.toast.com/posts/106), 이 밖에도 좋은 글이 많이 있습니다 😄 
 
-<br />
+---
 
 ## Golang
 - [Go 개발을 위한 환경 설정 및 튜토리얼](Golang-environment-setup-and-tutorials)
 
-<br />
+---
 
 ## Docker
+### Docker setup
+#### On Linux
 - [Docker 한방 설치 Script](https://github.com/cb-contributhon/cb-coffeehouse/tree/master/scripts/docker-setup)
+#### On Windows
+- [WSL2 초기 셋업부터 도커로 서버 실행까지](https://www.44bits.io/ko/post/wsl2-install-and-basic-usage)
+
+### Docker tutorials
 - [Docker 간단 실습](https://github.com/cb-contributhon/cb-contributhon-2020/tree/master/w3#2-docker-%EA%B0%84%EB%8B%A8-%EC%8B%A4%EC%8A%B5)
+
+### Docker commands
 - [Docker commands](Docker-commands)
 
-<br />
+---
 
 ## Cloud-Barista
 - [CB-Spider 컨테이너 시작 절차](CB-Spider-container-startup-procedure)
 
-<br />
-
-## Window
-- [WSL2 초기 셋업부터 도커로 서버 실행까지](https://www.44bits.io/ko/post/wsl2-install-and-basic-usage)
+---
