@@ -1,8 +1,8 @@
-# About GITHUB_TOKEN secret and personal access tokens
+# About GitHub secrets and personal access tokens
 
-We sometimes see **`GITHUB_TOKEN` secret** when using GitHub Actions (e.g., `github-token: ${{secrets.GITHUB_TOKEN}}`). Of course, it could be used in many ways. And also, there is another token which is **the personal access tokens (PATs)**.
+We sometimes see **`GITHUB_TOKEN` secret** when using GitHub Actions (e.g., `github-token: ${{secrets.GITHUB_TOKEN}}`). And also, there is another token which is **the personal access tokens (PATs)**. I would like to describe those and I hope this is helpful for you to understand the secrets and tokens.
 
-This article focuses on describing the use of GITHUB_TOKEN secret in GitHub Actions. PATs will be described briefly.
+This article mainly describes the use of GitHub secrets (e.g., `GITHUB_TOKEN` secret) in GitHub Actions. PATs will be described briefly. Of course, Those could be used in many ways. 
 
 ## Two Tokens?
 Actually, one is the secret and another is the token.
