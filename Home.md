@@ -31,7 +31,7 @@
 ---
 
 ## GitHub
-- [About GITHUB_TOKEN secret and personal access tokens](About-GITHUB_TOKEN-secret-and-personal-access-tokens)
+- [About GitHub secrets and personal access tokens](About-GitHub-secrets-and-personal-access-tokens)
 
 ---
 
