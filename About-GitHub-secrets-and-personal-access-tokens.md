@@ -31,6 +31,8 @@ Please, see [Authentication in a workflow](https://docs.github.com/en/free-pro-t
 You should create a personal access token to use in place of a password with the command line or with the API.
 ### How to create a personal access token
 Please, see [Creating a personal access token](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/creating-a-personal-access-token) from GitHub Docs.
+### Example
+To authenticate against the GitHub Container Registry, you will need to create a new personal access token (PAT) with the appropriate scopes. (see [here](https://github.com/docker/login-action#github-container-registry))
 
 
 ## References (Unorganized)
