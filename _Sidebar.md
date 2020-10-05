@@ -1,11 +1,11 @@
-[Home](https://github.com/cb-contributhon/cb-coffeehouse/wiki)
+**[Home](https://github.com/cb-contributhon/cb-coffeehouse/wiki)**
 
-Learning about the public cloud
+**Learning about the public cloud**
 - [AWS Instance Creation Tip by AWS Go SDK](AWS-Instance-Creation-Tip)
 - [Amazon EC2-Creating an AWS EC2 Instance](https://chloe-codes1.gitbook.io/til/aws/aws_tips/amazon_ec2-creating_an_aws_ec2_instance)
 - [One step into the key pair](One-step-into-the-key-pair)
 
-Git
+**Git**
 - Getting Started with Git
    - [Git 101](Git-101)
    - [누구나 쉽게 이해할 수 있는 Git 입문](https://backlog.com/git-tutorial/kr/)
@@ -18,13 +18,13 @@ Git
 - How to write a good commit message
    - [좋은 git 커밋 메시지를 작성하기 위한 7가지 약속](https://meetup.toast.com/posts/106)
 
-GitHub
+**GitHub**
 - [About GitHub secrets and personal access tokens](About-GitHub-secrets-and-personal-access-tokens)
 
-Golang
+**Golang**
 - [Go 개발을 위한 환경 설정 및 튜토리얼](Golang-environment-setup-and-tutorials)
 
-Docker
+**Docker**
 - Docker setup
    - On Linux
       - [Docker 한방 설치 Script](https://github.com/cb-contributhon/cb-coffeehouse/tree/master/scripts/docker-setup)
@@ -37,8 +37,8 @@ Docker
 - Docker commands
    - [Docker commands](Docker-commands)
 
-- Cloud-Barista
-   - [CB-Spider 컨테이너 시작 절차](CB-Spider-container-startup-procedure)
+**Cloud-Barista**
+- [CB-Spider 컨테이너 시작 절차](CB-Spider-container-startup-procedure)
 
-- The others
-   - [VM에서 Public IP 확인 방법](How-to-check-public-IP-in-a-virtual-machine)
+**The others**
+- [VM에서 Public IP 확인 방법](How-to-check-public-IP-in-a-virtual-machine)
