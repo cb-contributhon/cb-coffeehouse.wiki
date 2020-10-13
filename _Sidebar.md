@@ -20,6 +20,7 @@
 
 **GitHub**
 - [About GitHub secrets and personal access tokens](About-GitHub-secrets-and-personal-access-tokens)
+- [GitHub Container Registry (GHCR)](GitHub-Container-Registry)
 
 **Golang**
 - [Go 개발을 위한 환경 설정 및 튜토리얼](Golang-environment-setup-and-tutorials)
