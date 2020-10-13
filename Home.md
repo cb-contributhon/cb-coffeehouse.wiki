@@ -32,6 +32,7 @@
 
 ## GitHub
 - [About GitHub secrets and personal access tokens](About-GitHub-secrets-and-personal-access-tokens)
+- [GitHub Container Registry (GHCR)](GitHub-Container-Registry)
 
 ---
 
