@@ -48,7 +48,10 @@ To be updated with the following sections
 
 1. GitHub 로그인
 
-2. 우측 상단 GitHub Profile 클릭(아래 그림 참고)
+2. 우측 상단 GitHub Profile 클릭(아래 그림 참고)   
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/7975459/96961140-066f1c00-153f-11eb-8ee5-5688a1b430e6.png" width="20%" height="20%" >
+</p>
 
 3. Settings 클릭
 
@@ -72,7 +75,6 @@ To be updated with the following sections
 
 9. Genrate token 클릭
 
-![image](https://user-images.githubusercontent.com/7975459/96961140-066f1c00-153f-11eb-8ee5-5688a1b430e6.png)
 
 ## How to use it
 
