@@ -1,4 +1,4 @@
-# GitHub Container Registry
+# About GitHub Container Registry
 GitHub Container Registry (for short GHCR)에 대하여 설명합니다. GHCR 이전에 GitHub Package Registry도 공개 되었고, 저는 처음에 이둘이 혼란스러웠기에 다른점도 함께 설명하고자 합니다.
 
 GitHub Blog에서 GitHub Container Registry와 GitHub Package Registry를 모두 소개 하고 있습니다.
