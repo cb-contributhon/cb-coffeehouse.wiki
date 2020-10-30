@@ -1,5 +1,5 @@
-# Good to know when developing with Golang
-
+# Good things to know when you develop software with Golang
+Golang으로 소프트웨어를 개발할때 알아두면 좋은 내용 입니다.
 
 ## Package naming
 According to the The Go Blog - Package names](https://blog.golang.org/package-names#TOC_2.),
