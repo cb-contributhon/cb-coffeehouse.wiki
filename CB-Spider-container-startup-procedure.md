@@ -25,3 +25,7 @@ sudo docker stop cb-spider
 sudo docker run --rm -p 1024:1024 -p 2048:2048  -v /tmp/meta_db:/root/go/src/github.com/cloud-barista/cb-spider/meta_db --name cb-spider cloudbaristaorg/cb-spider:v0.2.0-20200821
 ```
 `-v` 옵션 설명은 [<ins>여기</ins>](https://github.com/cb-contributhon/cb-coffeehouse/wiki/Docker-commands#use-volumes)참고
+
+---
+# * Reference
+- [latest Guide](https://github.com/cloud-barista/cb-spider/wiki/Docker-based-Start-Guide)
