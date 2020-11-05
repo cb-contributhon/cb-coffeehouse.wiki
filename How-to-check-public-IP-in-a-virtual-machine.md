@@ -107,3 +107,11 @@ Current IP Address: XXX.XXX.XXX.XXX
 
 ## Reference
 - [IWINV Public(공인) IP 확인 방법](https://idchowto.com/?p=32574)
+
+---
+
+# How about `Go`
+> Precondition: `github.com/chyeh/pubip` is imported.
+
+- [You can see here!!](https://github.com/cloud-barista/cb-spider/blob/9ce2c5ac980543624395e5d382f340c13d1b111d/api-runtime/rest-runtime/CBSpiderRuntime.go#L54)
+
