@@ -19,6 +19,7 @@
 ### Getting Started with Git
 - [Git 101](Git-101)
 - [누구나 쉽게 이해할 수 있는 Git 입문](https://backlog.com/git-tutorial/kr/)
+- [Git branching strategy and release management](Git-branching-strategy-and-release-management)
 
 ### Git Command
 - [Git Tips & Tricks](Git-Tips-&-Tricks)
