@@ -12,7 +12,7 @@
 
 - Git Command
    - [Git Tips & Tricks](Git-Tips-&-Tricks)
-   - [Git stash 명령어 사용하기](https://github.com/cb-contributhon/cb-coffeehouse/tree/master/scripts/docker-setup)
+   - [Git stash 명령어 사용하기](https://gmlwjd9405.github.io/2018/05/18/git-stash.html)
    - [rebase 로 커밋 합치기](http://ko.gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html)
 
 - How to write a good commit message
