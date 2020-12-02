@@ -61,6 +61,6 @@ Vicent는 제안한 git-flow를 많은 소프트웨어 팀에서 일종의 표�
 
 
 ## Release management
-GitHub에서 Release 및 Tag 하는 방법에 대하여 설명합니다.
+GitHub에서 Release 및 Tag 하는 방법에 대해서는 하여 설명하려다가, GitHub Docs에서 제공하는 좋은 레퍼런스를 찾아서 이것으로 대신합니다. 😃 
 
-[To be described]
+[Managing releases in a repository](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/managing-releases-in-a-repository)
