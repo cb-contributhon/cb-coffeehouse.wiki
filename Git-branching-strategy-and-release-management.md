@@ -22,7 +22,7 @@ Git을 활용한 프로젝트를 보면 `master`브랜치 하나만 있는 경�
 Vicent는 제안한 git-flow를 많은 소프트웨어 팀에서 일종의 표준처럼 취급하기 시작하면서 인기를 얻었지만 만병통치약 처럼 사용하는데 안타까워 했습니다. 글을 쓴 이후로 10년이 지난 지금, 소프트웨어의 종류도 많이 달라졌기 떄문에 팀이 소프트웨어의 Continuous Delivery 제공하는 경우 git-flow를 적용하는 대신 훨씬 더 간단한 워크플로우 (like GitHub flow)를 채택하는 것이 좋다고 이야기 합니다. 그러나, 명시적으로 버전이 지정된 소프트웨어를 빌드하거나 여러 버전의 소프트웨어를 지원해야하는 경우 git-flow는 여전히 팀에 적합하다고도 합니다. 결론적으로 만병 통치약은 존재하지 않는 것과 자신의 상황을 고려하는 것을 항상 기억해야 한다고 합니다. 불편해하지 마시고, 스스로 결정하십시오.
 
 <p align="center">
-  <img src="https://nvie.com/img/git-model@2x.png" width="50%" height="50%">
+  <img src="https://nvie.com/img/git-model@2x.png" width="70%" height="70%">
 </p>
 
 출처: [Vincent Driessen, A successful Git branching model, 2010](https://nvie.com/posts/a-successful-git-branching-model/)
