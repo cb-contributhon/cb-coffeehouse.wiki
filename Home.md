@@ -34,6 +34,7 @@
 ## GitHub
 - [About GitHub secrets and personal access tokens](About-GitHub-secrets-and-personal-access-tokens)
 - [About GitHub Container Registry (GHCR)](About-GitHub-Container-Registry)
+- [Getting started with GitHub Container Registry](Getting-started-with-GitHub-Container-Registry)
 
 ---
 
