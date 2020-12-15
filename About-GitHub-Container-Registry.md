@@ -7,13 +7,13 @@ GitHub Blog에서 GitHub Container Registry와 GitHub Package Registry를 모두
 
 
 ## Overview of GitHub Container Registry
-Kayla Ngan에 따르면, 2019년 5월 10일부터 배포된 GitHub Packages를 통해 수억개의 패키지가 GitHub에서 다운로드 되었고, Docker 패키지가 두번째로 큰 생태계를 구성하였습니다(가장 큰 생태계는 npm). 한편 GitHub은 GitHub Packages가 이미 소프트웨어 개발 및 배포에 대한 우수한 추적성을 보여주고 있음에도 **GitHub Container Registry를 사용하여 개발자에게 제공하는 경험과 성능을 개선하기 위해 새로운 기능을 추가하고 있습니다.**
+Kayla Ngan에 따르면, 2019년 5월 10일부터 배포된 GitHub Packages를 통해 수억개의 패키지가 GitHub에서 다운로드 되었고, Docker 패키지가 두번째로 큰 생태계를 구성하였습니다(가장 큰 생태계는 npm). 한편 GitHub은 GitHub Packages가 이미 소프트웨어 개발 및 배포에 대한 우수한 추적성을 보여주고 있음에도 **개발자에게 제공하는 경험과 성능을 개선하기 위해 GitHub Container Registry 제공하고, 여기에 새로운 기능을 추가하고 있습니다.**
 
 ### Introducing GitHub Container Registry
-GHCR은 공개 베타를 진행중에 있고, **GHCR은 공개 이미지에 대해 무료** 입니다(베타 기간동안 비공개 이미지도 무료). GHCR은 GitHub Packages 내에서 컨테이너를 처리하는 방법을 개선하고 있으며, GitHub Actions와 함께 활용하면 보다 높은 시너지 효과를 나타낼 것으로 보입니다.
+**GHCR은 공개 이미지에 대해 무료** 입니다(베타 기간동안 비공개 이미지도 무료). GHCR은 GitHub Packages 내에서 컨테이너를 처리하는 방법을 개선하고 있으며, GitHub Actions와 함께 활용하면 보다 높은 시너지 효과를 나타낼 것으로 보입니다.
 
 ### The difference between GHCR and GitHub Packages Docker registry
-GHCR 공개 1년 4개월 전에 GitHub Packages에서는 이미 Docker registry를 지원하고 있었습니다. 하지만, 아래와 같은 상황으로 인해 처음에 이해하기 어려웠기에 둘의 차이를 간단히 보이고자 합니다.
+GHCR 공개 1년 4개월 전에 GitHub Packages에서는 이미 Docker registry를 지원하고 있었고, 아래와 같은 상황으로 둘을 구분하여 이해하기 어려웠습니다.내용으로 인해 혼란스러웠습니다. 그래서, 둘의 차이를 간단히 보이고자 합니다.
 - GitHub Packages 내에서 Docker registry를 지원함 (아래 그림1 참고)
 - "GitHub Packages Docker registry"를 줄여 "Docker package registry"라고 하는 경우가 있음
 - GHCR에 저장된 Container images를 개인 계정 또는 조직 계정의 Packages에서 확인 가능 (아래 그림2 참고)
@@ -32,7 +32,10 @@ GHCR 공개 1년 4개월 전에 GitHub Packages에서는 이미 Docker registry�
 From [Domain changes](https://docs.github.com/en/free-pro-team@latest/packages/getting-started-with-github-container-registry/migrating-to-github-container-registry-for-docker-images#domain-changes)
 
 
-#### The difference of registry relation/position
+#### The difference in relation/position of registries
+
+두 레지스트리는 아래와 같은 차이가 존재합니다.
+
 - Packages registry: 패키지 레지스트리는 깃허브 저장소에 속함
 - Container registry: 컨테이너 레지스트리는 개인 계정이나 조직(Organization)에 속함
 
