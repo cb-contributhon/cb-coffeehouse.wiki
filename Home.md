@@ -59,6 +59,11 @@
 
 ---
 
+## gRPC
+- [A structure of gRPC applied microservices](A-structure-of-gRPC-applied-microservices)
+
+---
+
 ## Cloud-Barista
 - [CB-Spider 컨테이너 시작 절차](CB-Spider-container-startup-procedure)
 
