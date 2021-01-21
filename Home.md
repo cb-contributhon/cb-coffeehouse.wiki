@@ -41,6 +41,7 @@
 ## Golang
 - [Go 개발을 위한 환경 설정 및 튜토리얼](Golang-environment-setup-and-tutorials)
 - [Golang으로 개발할때 알아두면 좋은 것](Good-things-to-know-when-you-develop-software-with-Golang)
+- [예제를 통해 이해하는 Logging level](The-logging-level-to-understand-through-examples]
 
 ---
 
